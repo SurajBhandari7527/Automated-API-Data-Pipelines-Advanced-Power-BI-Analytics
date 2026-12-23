@@ -2,6 +2,10 @@
 # Automated-API-Data-Pipelines-Advanced-Power-BI-Analytics
 I built an automated pipeline using a Python script to ingest macroeconomic data from the World Bank REST API, transform it, and model it in Power BI. I used advanced DAX to calculate historical percentage changes dynamically and integrated Python scripts for correlation matrix heatmaps and health expenditure regression analysis.
 
+Final dashboard:
+<img width="1131" height="752" alt="Screenshot 2026-12-23 134754" src="https://github.com/user-attachments/assets/9b48152f-f38b-4ed2-a208-c99267081484" />
+
+
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![DAX](https://img.shields.io/badge/DAX-Data_Analysis_Expressions-blue?style=for-the-badge)
